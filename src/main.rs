@@ -526,8 +526,10 @@ fn telephone(r: &Reglages, sessions: &[Session]) {
     if arretes > 0 {
         corps += &format!(" {arretes} arrêté{} en plein travail ?", if arretes > 1 { "s" } else { "" });
     }
+    // le même réglage que claude-hook : « couleur » ne laisse pas sortir les titres
+    let couleur_seule = champ(&cfg, "ntfy_texte").as_deref() == Some("couleur");
     for s in sessions {
-        let nom = if s.titre.is_empty() { &s.nom } else { &s.titre };
+        let nom = if couleur_seule || s.titre.is_empty() { &s.nom } else { &s.titre };
         corps += &format!("\n{} {nom} ({})", s.icone, s.texte);
     }
     let quand = heure(SystemTime::now(), false);
