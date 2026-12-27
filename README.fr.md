@@ -16,6 +16,8 @@ Une fenêtre compte comme occupée si Claude répond, si une de ses commandes to
 
 ## Installer
 
+**Télécharger :** [dernière version](https://github.com/glime32/dodo/releases/latest), déjà compilé pour Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/dodo
 cd dodo

@@ -16,6 +16,8 @@ It is written in Rust with no dependency but libc. It wakes up every 20 seconds 
 
 ## Install
 
+**Download:** [latest release](https://github.com/glime32/dodo/releases/latest), built for Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/dodo
 cd dodo
